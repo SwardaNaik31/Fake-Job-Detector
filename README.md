@@ -85,7 +85,7 @@ fake-job-detector/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/fake-job-detector.git
+git clone https://github.com/SwardaNaik31/fake-job-detector.git
 cd fake-job-detector
 ```
 
